@@ -10,23 +10,17 @@ I build scalable backend systems, distributed applications, and cloud-native sol
 
 ## 🛠️ Technologies & Tools
 
-**Languages:** Java, Python, JavaScript, TypeScript
-
-**Backend:** Spring Boot, Node.js, Microservices
-
-**Architecture:** Distributed Systems, Event-Driven Architecture
-
-**Messaging:** Apache Kafka, RabbitMQ
-
-**Security:** Spring Security, OAuth2, OIDC, JWT, Keycloak
-
-**Databases:** PostgreSQL, MongoDB, Redis
-
-**Cloud:** AWS, Microsoft Azure, Google Cloud
-
-**DevOps:** Docker, Kubernetes, Terraform, CI/CD
-
-**AI & Generative AI:** LangChain, LangGraph, RAG, MCP
+| Category | Technologies |
+|---|---|
+| **Languages** | Java, Python, JavaScript, TypeScript |
+| **Backend** | Spring Boot, Node.js, Microservices |
+| **Architecture** | Distributed Systems, Event-Driven Architecture |
+| **Messaging** | Apache Kafka, RabbitMQ |
+| **Security** | Spring Security, OAuth2, OIDC, JWT, Keycloak |
+| **Databases** | PostgreSQL, MongoDB, Redis |
+| **Cloud** | AWS, Microsoft Azure, Google Cloud |
+| **DevOps** | Docker, Kubernetes, Terraform, CI/CD |
+| **AI & GenAI** | LangChain, LangGraph, RAG, MCP |
 
 ## 💼 Professional Experience
 
